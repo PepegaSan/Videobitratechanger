@@ -28,4 +28,4 @@ Settings are stored in `mass_bitrate_gui_config.json` (local only; see `mass_bit
 
 ## License
 
-MIT
+This project is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
